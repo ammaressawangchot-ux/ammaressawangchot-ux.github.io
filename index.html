@@ -305,6 +305,53 @@
         .skill-showcase-card:hover .skill-banner-photo {
             transform: scale(1.06);
         }
+        /* การ์ดสำหรับผลงาน TikTok / คลิปสั้น */
+        .tiktok-card {
+            background: var(--box-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .tiktok-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(229, 9, 20, 0.2);
+            border-color: var(--accent-color);
+        }
+        .tiktok-preview {
+            height: 170px;
+            background: linear-gradient(135deg, #1a0000 0%, #2b0609 55%, #111111 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px;
+            text-align: center;
+            border-bottom: 1px solid #262626;
+        }
+        .tiktok-preview i {
+            font-size: 2.2em;
+            color: var(--accent-color);
+        }
+        .tiktok-watch-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 7px 14px;
+            background-color: var(--accent-color);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 0.85em;
+            font-weight: 600;
+            transition: background-color 0.25s;
+        }
+        .tiktok-watch-btn:hover {
+            background-color: #b0060f;
+        }
     </style>
 </head>
 <body>
@@ -315,6 +362,7 @@
             <a href="#about">About Me</a>
             <a href="#skill">Skill</a>
             <a href="#youtube">YouTube</a>
+            <a href="#tiktok">TikTok</a>
             <a href="#short-mv">หนังสั้น/MV</a>
             <a href="#breakdown">Breakdown</a>
             <a href="#photo">ภาพนิ่ง</a>
@@ -753,6 +801,33 @@
                     <div class="video-wrap"><iframe src="https://www.youtube.com/embed/7BwAEhTPaZs" loading="lazy" allowfullscreen></iframe></div>
                     <div class="card-info"><h3 class="card-title">เปิดล้านเล่า EP.34</h3></div>
                 </div>
+            </div>
+        </section>
+        <!-- 🎯 เพิ่มหมวด TikTok ต่อจากหมวด YouTube -->
+        <section id="tiktok">
+            <h2 class="section-title">TikTok</h2>
+            <div class="grid-container">
+
+                <div class="card">
+                    <div class="video-wrap">
+                        <iframe src="https://www.youtube.com/embed/_PFmaNI-Y4Q" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="card-title">ผลงานคลิปสั้น 1</h3>
+                        <p class="card-desc">ตัดต่อคลิปสั้น</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="video-wrap">
+                        <iframe src="https://www.youtube.com/embed/jIWGgWcSerg" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-info">
+                        <h3 class="card-title">ผลงานคลิปสั้น 2</h3>
+                        <p class="card-desc">ตัดต่อคลิปสั้น</p>
+                    </div>
+                </div>
+
             </div>
         </section>
         <section id="photo">
